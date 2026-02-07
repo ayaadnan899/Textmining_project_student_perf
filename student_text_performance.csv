@@ -1,0 +1,21 @@
+﻿student_id,age,sex,G3,Success,teacher_comment,behavior_note,absence_reason,feedback_student
+1001,16,F,14,1,Étudiante sérieuse et motivée,Calme et attentive,Aucune,J'aime beaucoup étudier
+1002,17,M,9,0,Manque de concentration et absences fréquentes,Distrait,Maladie,J'ai du mal à me concentrer
+1003,18,M,12,1,Bon niveau mais travail irrégulier,Irrégulier,Familiale,Je dois mieux m'organiser
+1004,17,F,8,0,Difficultés importantes en mathématiques,Désorganisée,Inconnue,Je trouve la matière difficile
+1005,19,M,15,1,Très bon comportement en classe,Respectueux,Aucune,Je suis motivé pour réussir
+1006,16,F,16,1,Participation active et travail régulier,Participative,Aucune,Je travaille régulièrement
+1007,18,F,11,1,Bon potentiel mais manque d'organisation,Désorganisée,Familiale,J'oublie parfois mes devoirs
+1008,17,M,10,1,Résultats moyens mais élève discipliné,Discipliné,Aucune,Je fais de mon mieux
+1009,20,M,7,0,Absences répétées et manque d'intérêt,Peu impliqué,Inconnue,Je n'aime pas les mathématiques
+1010,19,F,13,1,Élève appliquée et attentive,Appliquée,Aucune,Je participe en classe
+1011,16,M,14,1,Travail constant et sérieux,Sérieux,Aucune,Je révise chaque semaine
+1012,18,F,15,1,Très bon niveau académique,Excellent,Aucune,Je comprends bien les cours
+1013,17,M,9,0,Manque de motivation générale,Démotivé,Inconnue,Je manque de motivation
+1014,19,F,12,1,Bonne progression ce semestre,Motivé,Aucune,Je progresse lentement
+1015,20,M,8,0,Difficultés persistantes malgré les efforts,Persévérant,Maladie,Je fais beaucoup d'efforts
+1016,18,F,16,1,Excellent comportement scolaire,Excellent,Aucune,Je suis très motivée
+1017,17,M,11,1,Participation correcte mais absences,Moyen,Familiale,Je dois réduire mes absences
+1018,16,F,13,1,Élève attentive et motivée,Motivée,Aucune,J'aime apprendre
+1019,19,M,10,1,Manque de travail personnel,Distrait,Inconnue,Je travaille peu à la maison
+1020,18,F,14,1,Bon engagement en classe,Engagé,Aucune,Je fais attention en classe
